@@ -1,6 +1,6 @@
 # Hi, I'm Vishal Thakur 👋
 
-### Aspiring Data Analyst | AI & Technology Learner | Front-End Projects
+Aspiring Data Analyst | Power BI • SQL • Excel • Python | Building real-world data & web projects
 
 I'm building my career in **Data Analytics and AI**, with a growing portfolio of
 real-world projects using data, web technologies and modern digital tools.
