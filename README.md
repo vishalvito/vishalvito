@@ -1,102 +1,36 @@
 # Hi, I'm Vishal Thakur 👋
 
-Aspiring Data Analyst | Power BI • SQL • Excel • Python | Building real-world data & web projects
+**Aspiring Data Analyst | SQL • Power BI • Excel • Python**
 
-I'm building my career in **Data Analytics and AI**, with a growing portfolio of
-real-world projects using data, web technologies and modern digital tools.
+I'm a mountain guide, rock climber and founder of **Bhrighu Adventure Travel** in Himachal Pradesh. I've spent years running trekking and climbing experiences, so I know how real businesses work: bookings, seasons, customers, safety and cost. Now I'm turning that experience into data skills.
 
-My professional background is in the outdoor adventure industry, where I work as
-a mountain guide, rock climber and mountaineer. I'm now combining that real-world
-experience with technology, analytics and problem solving.
+> I analyze data for tourism and adventure businesses, because I've run one.
 
 ---
 
-## 🎯 Currently Learning
+## 📊 Data Projects
 
-- 📊 Data Analytics
-- 🗄️ SQL
-- 📈 Microsoft Excel
-- 📊 Power BI
-- 🤖 AI tools and workflows
-- 🌐 HTML, CSS & JavaScript
-- 🔧 Git & GitHub
+| Project | Question answered | Tools | Links |
+|---|---|---|---|
+| **[Project name]** | [e.g. Which months bring the most trek bookings?] | Excel, Power BI | [Report](#) · [Repo](#) |
+| **[Project name]** | [e.g. How do trek prices vary by altitude and duration?] | SQL | [Repo](#) |
+| **[Project name]** | [e.g. What drives tourism trends in Himachal?] | Python | [Notebook](#) |
 
----
+## 🌐 Web Projects
 
-## 🚀 Featured Projects
+- 🏔️ **[Mountain Guide Portfolio](https://vishalvito.github.io/vishal-thakur-portfolio/)**: responsive portfolio site (HTML, CSS, JavaScript) · [Repo](https://github.com/vishalvito/vishal-thakur-portfolio)
+- 🧺 **[Pahadi Tokri](https://vishalvito.github.io/pahadi_tokri/)**: multi-page e-commerce front end with cart, wishlist and checkout flow · [Repo](https://github.com/vishalvito/pahadi_tokri)
 
-### 🏔️ Mountain Guide Portfolio
+## 🧰 Tools
 
-A cinematic responsive portfolio website showcasing mountain guiding,
-climbing and expedition experience.
+**Data:** Excel · SQL · Power BI · Python
+**Web:** HTML · CSS · JavaScript
+**Workflow:** Git · GitHub · VS Code · AI-assisted analysis
 
-**Tech:** HTML • CSS • JavaScript • GitHub Pages
+## 🎯 Looking for
 
-[View Live Website](https://vishalvito.github.io/vishal-thakur-portfolio/) |
-[View Repository](https://github.com/vishalvito/vishal-thakur-portfolio)
+Junior Data Analyst, Reporting/BI Analyst and Business Analyst roles, remote or hybrid. Open to freelance dashboard and reporting work for tourism and small businesses.
 
----
+## 📫 Connect
 
-### 🧺 Pahadi Tokri — E-Commerce Website
-
-A multi-page Himalayan e-commerce front-end project featuring products,
-categories, cart functionality, wishlist, checkout flow and responsive design.
-
-**Tech:** HTML • CSS • JavaScript • LocalStorage • GitHub Pages
-
-[View Live Website](https://vishalvito.github.io/pahadi_tokri/) |
-[View Repository](https://github.com/vishalvito/pahadi_tokri)
-
----
-
-## 📊 Data Analytics Portfolio
-
-I'm currently building projects in:
-
-- Excel data analysis
-- SQL data exploration
-- Power BI dashboards
-- Python data analysis
-- Data visualization
-
-New projects will be added here as I complete them.
-
----
-
-## 🧰 Technologies & Tools
-
-**Data**
-
-`Excel` `SQL` `Power BI` `Python`
-
-**Web**
-
-`HTML5` `CSS3` `JavaScript`
-
-**Tools**
-
-`Git` `GitHub` `VS Code`
-
----
-
-## 🌱 What I'm Working Toward
-
-I'm developing practical skills and portfolio projects for opportunities in:
-
-- Data Analytics
-- Junior Data Analyst roles
-- Reporting & Dashboard Development
-- AI-assisted data workflows
-- Entry-level technology roles
-
----
-
-## 📍 Based in
-
-Himachal Pradesh, India
-
----
-
-### Thanks for visiting my profile!
-
-I'm continuously learning, building and adding new projects to this GitHub.
+[LinkedIn](#) · [Portfolio](https://vishalvito.github.io/vishal-thakur-portfolio/) · [Email](mailto:your@email.com)
